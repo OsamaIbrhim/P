@@ -1,0 +1,13 @@
+{
+  "name": "osama-cinematic-portfolio",
+  "private": true,
+  "version": "4.0.0",
+  "description": "Cinematic systems-driven portfolio for Osama Ibrahim \u2014 release candidate",
+  "scripts": {
+    "dev": "npx --yes http-server -p 4173",
+    "preview": "npx --yes http-server -p 4173",
+    "check": "node --check app.js && node --check work.js && node --check data/projects.js && python3 scripts/qa.py",
+    "serve": "npx --yes http.server 4173"
+  },
+  "type": "module"
+}
