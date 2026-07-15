@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <path d="M71.8 17.9C64.9 13.9 57.1 12 49.2 12C28.6 12 12 28.7 12 49.3C12 69.9 28.6 86.6 49.2 86.6C58.1 86.6 66.2 83.5 72.6 78.3" stroke="#f1efe9" stroke-width="9.5" stroke-linecap="square" stroke-linejoin="bevel"/>
+  <path d="M78.4 24.1L68.8 15.2" stroke="#f1efe9" stroke-width="9.5" stroke-linecap="square"/>
+  <path d="M51.2 27V73" stroke="#f1efe9" stroke-width="8.5" stroke-linecap="square"/>
+  <path d="M41.8 27H60.6M41.8 73H60.6" stroke="#f1efe9" stroke-width="8.5" stroke-linecap="square"/>
+</svg>

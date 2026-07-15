@@ -2,413 +2,98 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="description" content="Osama Ibrahim — Software Engineer and Full-Stack Developer building reliable digital products from interface to infrastructure." />
-  <meta name="theme-color" content="#050506" />
-  <title>Osama Ibrahim — Software Engineer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#050507" />
+  <meta name="description" content="Osama Ibrahim — Software Engineer and Full-Stack Developer." />
+  <title>Osama Ibrahim — Intro & Hero Prototype V6</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
-  <link rel="canonical" href="https://osamaibrhim.github.io/OsamaIbrahim/" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Osama Ibrahim — Software Engineer" />
-  <meta property="og:description" content="Software Engineer and Full-Stack Developer building reliable digital products from interface to infrastructure." />
-  <meta property="og:url" content="https://osamaibrhim.github.io/OsamaIbrahim/" />
-  <meta property="og:image" content="https://osamaibrhim.github.io/OsamaIbrahim/assets/og-cover.png" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Osama Ibrahim — Software Engineer" />
-  <meta name="twitter:description" content="Reliable digital products, built across the product stack." />
-  <meta name="twitter:image" content="https://osamaibrhim.github.io/OsamaIbrahim/assets/og-cover.png" />
-  <link rel="manifest" href="./manifest.webmanifest" />
-  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="./styles.css" />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Osama Ibrahim",
-    "jobTitle": "Software Engineer and Full-Stack Developer",
-    "url": "https://osamaibrhim.github.io/OsamaIbrahim/",
-    "email": "mailto:osamaibrahim1948@gmail.com",
-    "sameAs": [
-      "https://github.com/OsamaIbrhim",
-      "https://www.linkedin.com/in/osamaibrhim"
-    ],
-    "knowsAbout": ["React", "Next.js", "TypeScript", "Node.js", "Express", "MongoDB", "Full-Stack Development"]
-  }
-  </script>
-  <noscript><style>body.is-loading{overflow:auto}.intro{display:none}.site-header{opacity:1;transform:none}.section{content-visibility:visible}</style></noscript>
 </head>
-<body class="is-loading">
-  <a class="skip-link" href="#main-content">SKIP TO CONTENT</a>
-  <canvas id="network-canvas" aria-hidden="true"></canvas>
-  <div class="noise" aria-hidden="true"></div>
+<body class="is-intro">
+  <a class="skip-link" href="#hero">Skip intro</a>
 
-  <div class="intro" id="intro" role="status" aria-live="polite" aria-busy="true" aria-label="Loading portfolio">
-    <canvas id="intro-canvas" aria-hidden="true"></canvas>
-    <div class="intro__frame" aria-hidden="true">
-      <span class="intro__corner intro__corner--tl"></span>
-      <span class="intro__corner intro__corner--tr"></span>
-      <span class="intro__corner intro__corner--bl"></span>
-      <span class="intro__corner intro__corner--br"></span>
-      <span class="intro__axis intro__axis--x"></span>
-      <span class="intro__axis intro__axis--y"></span>
-    </div>
-    <div class="intro__top mono">
+  <canvas id="cinema" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="pulse-lens" id="pulse-lens" aria-hidden="true"></div>
+
+  <section class="intro" id="intro" aria-label="Portfolio introduction" aria-live="polite">
+    <div class="intro__chrome mono">
       <span>OSAMA IBRAHIM / PORTFOLIO</span>
-      <span id="intro-progress">000</span>
+      <span id="intro-count">000</span>
     </div>
-    <div class="intro__copy">
-      <span id="intro-status" aria-atomic="true">CONNECTING SYSTEM</span>
-      <button class="intro__skip" id="skip-intro" type="button">SKIP INTRO</button>
+
+    <div class="intro__center">
+      <p class="intro__status mono" id="intro-status">ASSEMBLING FORM</p>
+      <div class="intro__meter" aria-hidden="true"><i id="intro-meter"></i></div>
     </div>
-  </div>
+
+    <div class="intro__coordinates mono" aria-hidden="true">
+      <span>MARK / OI—01</span>
+      <span>FORM / APERTURE</span>
+    </div>
+    <button class="intro__skip mono" id="skip-intro" type="button">SKIP INTRO</button>
+  </section>
 
   <header class="site-header" id="site-header">
-    <a class="brand" href="#top" aria-label="Osama Ibrahim home">
-      <svg class="brand__mark" viewBox="0 0 120 120" aria-hidden="true">
-        <path class="brand__arc brand__arc--one" d="M91 29A42 42 0 1 0 91 91" />
-        <path class="brand__arc brand__arc--two" d="M91 29L74 42" />
-        <path class="brand__stem" d="M62 24V96" />
-        <path class="brand__link" d="M31 40L62 24L91 29M29 79L62 96L91 91" />
-        <circle cx="91" cy="29" r="3" />
-        <circle cx="31" cy="40" r="2.4" />
-        <circle cx="29" cy="79" r="2.4" />
-        <circle cx="91" cy="91" r="3" />
-        <circle cx="62" cy="24" r="3" />
-        <circle cx="62" cy="96" r="3" />
-      </svg>
-      <span class="brand__word">OSAMA IBRAHIM</span>
+    <a class="brand" href="#hero" aria-label="Osama Ibrahim home">
+      <img class="brand__mark" src="./assets/oi-mark.svg" alt="" />
+      <span>OSAMA IBRAHIM</span>
     </a>
-
-    <button class="menu-toggle" id="menu-toggle" aria-controls="site-menu" aria-expanded="false" type="button">
-      <span>INDEX</span><span class="menu-toggle__dot"></span>
+    <button class="index-button mono" type="button" aria-label="Open index">
+      <span>INDEX</span><i></i>
     </button>
   </header>
 
-  <nav class="site-menu" id="site-menu" aria-hidden="true" inert>
-    <div class="site-menu__network" aria-hidden="true">
-      <svg viewBox="0 0 900 900">
-        <circle cx="450" cy="450" r="255" />
-        <circle cx="450" cy="450" r="165" />
-        <path d="M275 285L450 178L642 284L694 506L513 690L277 621L206 438Z" />
-        <path d="M450 178V690M206 438L694 506M275 285L642 284M277 621L513 690" />
-        <g><circle cx="450" cy="178" r="8"/><circle cx="275" cy="285" r="7"/><circle cx="642" cy="284" r="7"/><circle cx="206" cy="438" r="6"/><circle cx="694" cy="506" r="8"/><circle cx="277" cy="621" r="7"/><circle cx="513" cy="690" r="7"/></g>
-      </svg>
-      <strong>OI</strong>
-    </div>
-    <div class="site-menu__top mono">
-      <span>INDEX / OSAMA IBRAHIM</span>
-      <span><i></i> AVAILABLE FOR SOFTWARE ROLES</span>
-      <span id="local-time">CAIRO / --:--</span>
-    </div>
-    <div class="site-menu__inner">
-      <div class="site-menu__primary">
-        <p class="eyebrow mono">NAVIGATION</p>
-        <a href="#top" data-menu-index="01"><span>01</span> HOME</a>
-        <a href="#work" data-menu-index="02"><span>02</span> WORK</a>
-        <a href="#about" data-menu-index="03"><span>03</span> ABOUT</a>
-        <a href="#contact" data-menu-index="04"><span>04</span> CONTACT</a>
-      </div>
-      <div class="site-menu__work">
-        <p class="eyebrow mono">SELECTED SYSTEMS</p>
-        <a href="./work.html?project=bold"><span>01</span><b>BOLD</b><em>RETAIL OS</em></a>
-        <a href="./work.html?project=nook"><span>02</span><b>NOOK</b><em>COMMERCE</em></a>
-        <a href="./work.html?project=network-of-trust"><span>03</span><b>NETWORK OF TRUST</b><em>VERIFICATION</em></a>
-        <a href="./work.html?project=lifeline"><span>04</span><b>LIFELINE</b><em>COORDINATION</em></a>
-      </div>
-    </div>
-    <div class="site-menu__bottom mono">
-      <div class="site-menu__socials">
-        <a href="https://github.com/OsamaIbrhim" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
-        <a href="https://www.linkedin.com/in/osamaibrhim" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
-        <a href="mailto:osamaibrahim1948@gmail.com">EMAIL ↗</a>
-      </div>
-      <span>SOFTWARE ENGINEER / FULL-STACK DEVELOPER</span>
-    </div>
-  </nav>
-
-  <main id="main-content" tabindex="-1">
-    <span id="top" class="anchor-target" aria-hidden="true"></span>
-    <section class="hero section" aria-labelledby="hero-title">
-      <div class="hero__field" aria-hidden="true">
-        <div class="hero__halo hero__halo--a"></div>
-        <div class="hero__halo hero__halo--b"></div>
-        <div class="hero__system" id="hero-system">
-          <span class="hero__orbit hero__orbit--outer"></span>
-          <span class="hero__orbit hero__orbit--middle"></span>
-          <span class="hero__orbit hero__orbit--inner"></span>
-          <span class="hero__axis hero__axis--one"></span>
-          <span class="hero__axis hero__axis--two"></span>
-          <span class="hero__axis hero__axis--three"></span>
-          <span class="hero__node hero__node--1"></span>
-          <span class="hero__node hero__node--2"></span>
-          <span class="hero__node hero__node--3"></span>
-          <span class="hero__node hero__node--4"></span>
-          <span class="hero__core"><i>OI</i></span>
-          <span class="hero__system-label hero__system-label--a mono">INTERFACE</span>
-          <span class="hero__system-label hero__system-label--b mono">SERVICES</span>
-          <span class="hero__system-label hero__system-label--c mono">DATA</span>
-        </div>
-      </div>
-
-      <div class="hero__topline mono reveal-up">
+  <main>
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero__topline hero-reveal mono">
         <span>PORTFOLIO / 2026</span>
         <span>MENOUFIA, EGYPT</span>
       </div>
 
-      <div class="hero__role mono reveal-up">
+      <div class="hero__role hero-reveal mono">
         <span>SOFTWARE ENGINEER</span>
         <span>FULL-STACK DEVELOPER</span>
       </div>
 
+      <div class="hero__reel hero-reveal mono" aria-hidden="true">
+        <span>SELECTED SYSTEMS</span>
+        <ol>
+          <li><b>01</b> BOLD / RETAIL OS</li>
+          <li><b>02</b> NOOK / COMMERCE</li>
+          <li><b>03</b> NETWORK / TRUST</li>
+          <li><b>04</b> LIFELINE / HEALTH</li>
+        </ol>
+      </div>
+
       <h1 class="hero__title" id="hero-title" aria-label="Osama Ibrahim">
-        <span class="hero__line hero__line--one reveal-up">OSAMA</span>
-        <span class="hero__line hero__line--two reveal-up">IBRAHIM</span>
+        <span class="hero__line hero__line--one"><i>OSAMA</i></span>
+        <span class="hero__line hero__line--two"><i>IBRAHIM</i></span>
       </h1>
 
-      <div class="hero__footerline">
-        <p class="hero__statement reveal-up">
-          BUILDING RELIABLE DIGITAL PRODUCTS<br />
-          FROM INTERFACE TO INFRASTRUCTURE.
-        </p>
-        <p class="hero__availability mono reveal-up"><i></i> AVAILABLE FOR SOFTWARE ROLES</p>
-        <div class="hero__scroll mono reveal-up">
-          <span>SCROLL TO EXPLORE</span>
-          <span class="hero__scroll-line"></span>
-        </div>
-      </div>
+      <p class="hero__statement hero-reveal">
+        I BUILD COMPLETE DIGITAL PRODUCTS —<br />
+        FROM THE INTERFACE TO THE SYSTEM BEHIND IT.
+      </p>
+
+      <div class="hero__availability hero-reveal mono"><i></i> AVAILABLE FOR SOFTWARE ROLES</div>
+      <div class="hero__scroll hero-reveal mono"><span>SCROLL TO EXPLORE</span><i></i></div>
     </section>
 
-    <section class="manifesto section" aria-labelledby="manifesto-title">
-      <div class="section-index mono">01 / APPROACH</div>
-      <div class="manifesto__copy">
-        <h2 class="manifesto__title" id="manifesto-title">
-          <span>I BUILD DIGITAL PRODUCTS</span>
-          <span>AS CONNECTED SYSTEMS —</span>
-          <span>NOT ISOLATED SCREENS.</span>
-        </h2>
-        <p>Every interface is shaped by the service behind it. Every service is shaped by the data and operation it supports. I work across those boundaries so the final product feels simple, even when the system is not.</p>
-      </div>
-      <div class="manifesto__diagram" aria-hidden="true">
-        <svg viewBox="0 0 720 720">
-          <circle cx="360" cy="360" r="252"/><circle cx="360" cy="360" r="172"/><circle cx="360" cy="360" r="86"/>
-          <path d="M360 108L578 234L578 486L360 612L142 486L142 234Z"/>
-          <path d="M360 108V612M142 234L578 486M578 234L142 486"/>
-          <g><circle cx="360" cy="108" r="7"/><circle cx="578" cy="234" r="7"/><circle cx="578" cy="486" r="7"/><circle cx="360" cy="612" r="7"/><circle cx="142" cy="486" r="7"/><circle cx="142" cy="234" r="7"/><circle cx="360" cy="360" r="10"/></g>
-        </svg>
-        <span class="mono manifesto__diagram-label manifesto__diagram-label--one">USER</span>
-        <span class="mono manifesto__diagram-label manifesto__diagram-label--two">PRODUCT</span>
-        <span class="mono manifesto__diagram-label manifesto__diagram-label--three">SYSTEM</span>
-      </div>
-      <div class="manifesto__system mono" aria-label="Connected product layers">
-        <span data-node="interface">INTERFACES</span><i></i><span data-node="services">SERVICES</span><i></i><span data-node="data">DATA</span><i></i><span data-node="operations">OPERATIONS</span>
-      </div>
-    </section>
-
-    <section class="work-intro section" id="work" aria-labelledby="work-title">
-      <div class="section-index mono">02 / SELECTED WORK</div>
-      <h2 id="work-title">SELECTED<br />WORK</h2>
-      <div class="work-intro__meta mono">
-        <span>FOUR SYSTEMS</span>
-        <span>2025—2026</span>
-      </div>
-    </section>
-
-    <section class="project project--bold section" data-project="bold" aria-labelledby="bold-title">
-      <div class="project__backdrop" aria-hidden="true"></div>
-      <div class="project__meta mono">
-        <span>01</span>
-        <span>RETAIL TECHNOLOGY</span>
-        <span>2026</span>
-      </div>
-      <div class="project__copy">
-        <h2 id="bold-title">BOLD</h2>
-        <p>AN OFFLINE-FIRST RETAIL PLATFORM CONNECTING SALES, INVENTORY, BRANCHES AND OPERATIONS.</p>
-        <a class="project__link" href="./work.html?project=bold">VIEW SYSTEM <span>↗</span></a>
-      </div>
-      <div class="visual visual--bold" aria-hidden="true">
-        <div class="bold-dashboard ui-plane">
-          <div class="ui-plane__top"><b>BOLD</b><span>ADMIN / BRANCH 04</span></div>
-          <div class="chart-lines"><i></i><i></i><i></i><i></i><i></i></div>
-          <div class="metric-row"><span>SALES<br /><b>128.4K</b></span><span>ORDERS<br /><b>1,842</b></span><span>STOCK<br /><b>94.2%</b></span></div>
-        </div>
-        <div class="bold-pos ui-plane">
-          <div class="ui-plane__top"><b>POS</b><span>OFFLINE READY</span></div>
-          <div class="pos-grid"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          <div class="pos-total"><span>TOTAL</span><b>EGP 1,284</b></div>
-        </div>
-        <div class="bold-sync mono"><span class="pulse"></span>LOCAL SALE → SYNCED</div>
-        <svg class="data-path" viewBox="0 0 900 500"><path d="M160 360 C340 220, 490 420, 750 160" /></svg>
-      </div>
-    </section>
-
-    <section class="project project--nook section" data-project="nook" aria-labelledby="nook-title">
-      <div class="project__backdrop" aria-hidden="true"></div>
-      <div class="project__meta mono">
-        <span>02</span>
-        <span>FULL-STACK COMMERCE</span>
-        <span>2026</span>
-      </div>
-      <div class="project__copy">
-        <h2 id="nook-title">NOOK</h2>
-        <p>A COMPLETE COMMERCE EXPERIENCE FROM PRODUCT DISCOVERY TO PAYMENT AND OPERATIONS.</p>
-        <a class="project__link" href="./work.html?project=nook">VIEW SYSTEM <span>↗</span></a>
-      </div>
-      <div class="visual visual--nook" aria-hidden="true">
-        <div class="nook-product product-orb product-orb--one"><span>01</span></div>
-        <div class="nook-product product-orb product-orb--two"><span>02</span></div>
-        <div class="nook-store ui-plane">
-          <div class="ui-plane__top"><b>NOOK</b><span>STORE / COLLECTION</span></div>
-          <div class="store-grid"><i></i><i></i><i></i></div>
-          <div class="checkout-line mono">CART → CHECKOUT → PAID</div>
-        </div>
-        <div class="payment-signal mono">WEBHOOK VERIFIED</div>
-      </div>
-    </section>
-
-    <section class="project project--trust section" data-project="network-of-trust" aria-labelledby="trust-title">
-      <div class="project__backdrop" aria-hidden="true"></div>
-      <div class="project__meta mono">
-        <span>03</span>
-        <span>SYSTEM ARCHITECTURE</span>
-        <span>2026</span>
-      </div>
-      <div class="project__copy">
-        <h2 id="trust-title">NETWORK<br />OF TRUST</h2>
-        <p>A MULTI-LAYER VERIFICATION SYSTEM CONNECTING IDENTITIES, RECORDS, SMART CONTRACTS AND WEB SERVICES.</p>
-        <a class="project__link" href="./work.html?project=network-of-trust">VIEW SYSTEM <span>↗</span></a>
-      </div>
-      <div class="visual visual--trust" aria-hidden="true">
-        <svg class="trust-network" viewBox="0 0 900 620">
-          <g class="links"><path d="M120 340L310 170L500 300L720 150"/><path d="M120 340L350 490L500 300L760 450"/><path d="M310 170L350 490"/><path d="M720 150L760 450"/></g>
-          <g class="nodes">
-            <circle cx="120" cy="340" r="14"/><circle cx="310" cy="170" r="20"/><circle cx="500" cy="300" r="30"/><circle cx="720" cy="150" r="18"/><circle cx="350" cy="490" r="17"/><circle cx="760" cy="450" r="22"/>
-          </g>
-          <g class="labels mono"><text x="82" y="380">STUDENT</text><text x="260" y="130">INSTITUTION</text><text x="455" y="355">RECORD</text><text x="680" y="110">CONTRACT</text><text x="300" y="540">CERTIFICATE</text><text x="715" y="505">VERIFIER</text></g>
-        </svg>
-        <div class="hash mono">0x8F…A19 / VERIFIED</div>
-      </div>
-    </section>
-
-    <section class="project project--lifeline section" data-project="lifeline" aria-labelledby="lifeline-title">
-      <div class="project__backdrop" aria-hidden="true"></div>
-      <div class="project__meta mono">
-        <span>04</span>
-        <span>HEALTHCARE PLATFORM</span>
-        <span>2025</span>
-      </div>
-      <div class="project__copy">
-        <h2 id="lifeline-title">LIFELINE</h2>
-        <p>A DIGITAL COORDINATION SYSTEM DESIGNED TO CONNECT URGENT NEED WITH AVAILABLE DONORS.</p>
-        <a class="project__link" href="./work.html?project=lifeline">VIEW SYSTEM <span>↗</span></a>
-      </div>
-      <div class="visual visual--lifeline" aria-hidden="true">
-        <div class="radar"><i></i><i></i><i></i><span class="request-dot"></span><span class="donor-dot donor-dot--one"></span><span class="donor-dot donor-dot--two"></span><span class="donor-dot donor-dot--three"></span></div>
-        <div class="lifeline-status mono"><span>REQUEST #A-104</span><b>SEARCHING → MATCHED → CONTACTED</b></div>
-        <svg class="match-line" viewBox="0 0 600 500"><path d="M110 260 C240 120, 350 380, 520 190"/></svg>
-      </div>
-    </section>
-
-    <section class="capabilities section" aria-labelledby="capabilities-title">
-      <div class="section-index mono">03 / ENGINEERING PROFILE</div>
-      <div class="capabilities__head">
-        <h2 id="capabilities-title">I WORK ACROSS<br />THE PRODUCT STACK.</h2>
-        <p>I move between product thinking and implementation: from the interaction a user touches to the API, data model, and operational workflow that make it dependable.</p>
-      </div>
-      <div class="capabilities__rows">
-        <div data-capability="01"><span class="mono">01 / INTERFACES</span><p>React · Next.js · TypeScript · Responsive UI</p><i>USER EXPERIENCE</i></div>
-        <div data-capability="02"><span class="mono">02 / SERVICES</span><p>Node.js · NestJS · Express · REST APIs</p><i>APPLICATION LOGIC</i></div>
-        <div data-capability="03"><span class="mono">03 / DATA</span><p>MongoDB · Prisma · Mongoose · Data Modeling</p><i>INFORMATION FLOW</i></div>
-        <div data-capability="04"><span class="mono">04 / PRODUCT SYSTEMS</span><p>Authentication · Payments · Dashboards · Offline Workflows</p><i>REAL OPERATIONS</i></div>
-      </div>
-    </section>
-
-    <section class="experience section" aria-labelledby="experience-title">
-      <div class="section-index mono">04 / EXPERIENCE</div>
-      <div class="experience__header">
-        <h2 id="experience-title">EXPERIENCE</h2>
-        <div class="experience__period mono"><span>MAY 2024</span><i></i><span>DEC 2024</span></div>
-      </div>
-      <div class="experience__entry">
-        <div class="experience__rail">
-          <span class="experience__year mono">2024</span>
-          <div class="experience__signal"><i></i><i></i><i></i><i></i></div>
-        </div>
-        <div class="experience__body">
-          <p class="experience__kicker mono">DIGICRAFTERZ / SENDIFIER CRM PLATFORM</p>
-          <h3>FULL-STACK<br />DEVELOPER</h3>
-          <p class="experience__summary">Built and optimized REST APIs, React interfaces, sales automation workflows, campaign features, and customer data-management modules for a production CRM platform.</p>
-          <div class="experience__facts">
-            <div><span class="mono">DELIVERY</span><strong>10+</strong><p>REST API flows designed and improved.</p></div>
-            <div><span class="mono">PRODUCT</span><strong>CRM</strong><p>Sales, campaign, customer, and workflow features.</p></div>
-            <div><span class="mono">STACK</span><strong>MERN</strong><p>Frontend and backend work inside a team environment.</p></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="about section" id="about" aria-labelledby="about-title">
-      <div class="about__portrait" aria-hidden="true">
-        <div class="about__portrait-grid"></div>
-        <svg class="about__portrait-figure" viewBox="0 0 700 900">
-          <defs><linearGradient id="figureFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f0ea" stop-opacity=".66"/><stop offset="1" stop-color="#f2f0ea" stop-opacity=".04"/></linearGradient></defs>
-          <path d="M350 120C260 120 208 188 211 286C214 365 255 411 278 432C219 471 177 554 163 716H537C523 554 481 471 422 432C445 411 486 365 489 286C492 188 440 120 350 120Z" fill="none" stroke="url(#figureFade)"/>
-          <path d="M235 286C270 304 309 312 350 312C391 312 430 304 465 286M278 432C326 455 374 455 422 432M199 620H501" fill="none" stroke="rgba(242,240,234,.18)"/>
-          <g fill="#f2f0ea"><circle cx="350" cy="120" r="5"/><circle cx="211" cy="286" r="4"/><circle cx="489" cy="286" r="4"/><circle cx="278" cy="432" r="4"/><circle cx="422" cy="432" r="4"/><circle cx="163" cy="716" r="4"/><circle cx="537" cy="716" r="4"/></g>
-        </svg>
-        <div class="about__scan"></div>
-        <div class="about__portrait-meta mono"><span>PROFILE / 2026</span><span>CAIRO, EGYPT</span></div>
-        <div class="about__portrait-mark">OI</div>
-      </div>
-      <div class="about__copy">
-        <div class="section-index mono">05 / ABOUT</div>
-        <h2 id="about-title">I CARE ABOUT THE PARTS USERS SEE — AND THE SYSTEMS THEY NEVER HAVE TO THINK ABOUT.</h2>
-        <p>Software engineer focused on building complete products: clear interfaces, dependable APIs, maintainable data flows, and operational tools that hold up beyond the demo.</p>
-        <div class="about__details">
-          <div><span class="mono">EDUCATION</span><p>B.Sc. Computer Science<br />Menoufia University · 2025</p></div>
-          <div><span class="mono">FOCUS</span><p>Software companies<br />Full-stack product engineering</p></div>
-        </div>
-        <a href="./assets/osama-ibrahim-cv.pdf" target="_blank" rel="noopener noreferrer">DOWNLOAD CV <span>↗</span></a>
-      </div>
-    </section>
-
-    <section class="contact section" id="contact" aria-labelledby="contact-title">
-      <div class="contact__field" aria-hidden="true"><i></i><i></i><i></i><span></span></div>
-      <div class="section-index mono">06 / CONTACT</div>
-      <div class="contact__status mono"><i></i><span>AVAILABLE FOR SOFTWARE ROLES</span><span id="contact-time">CAIRO / --:--</span></div>
-      <h2 id="contact-title">LET'S BUILD<br />SOMETHING<br />THAT WORKS.</h2>
-      <a class="contact__email" href="mailto:osamaibrahim1948@gmail.com"><span>OSAMAIBRAHIM1948</span><span>@GMAIL.COM</span><i>↗</i></a>
-      <div class="contact__links mono">
-        <a href="https://github.com/OsamaIbrhim" target="_blank" rel="noopener noreferrer">GITHUB <span>↗</span></a>
-        <a href="https://www.linkedin.com/in/osamaibrhim" target="_blank" rel="noopener noreferrer">LINKEDIN <span>↗</span></a>
-        <a href="./assets/osama-ibrahim-cv.pdf" target="_blank" rel="noopener noreferrer">CV <span>↗</span></a>
+    <section class="after-hero" aria-label="Selected work introduction">
+      <p class="after-hero__index mono">01 / SELECTED WORK</p>
+      <h2>PRODUCTS THAT<br /><span>MOVE AS ONE</span><br />SYSTEM.</h2>
+      <p class="after-hero__copy">Four complete products spanning retail operations, commerce, verification, and healthcare coordination.</p>
+      <div class="after-hero__list mono">
+        <span>01 — BOLD</span><span>02 — NOOK</span><span>03 — NETWORK OF TRUST</span><span>04 — LIFELINE</span>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="footer__network" aria-hidden="true">
-      <svg viewBox="0 0 1200 620">
-        <path d="M835 112A248 248 0 1 0 835 508"/><path d="M835 112L735 190"/><path d="M660 80V540"/><path d="M360 180L660 80L835 112M330 432L660 540L835 508"/>
-        <g><circle cx="835" cy="112" r="8"/><circle cx="360" cy="180" r="7"/><circle cx="330" cy="432" r="7"/><circle cx="835" cy="508" r="8"/><circle cx="660" cy="80" r="8"/><circle cx="660" cy="540" r="8"/></g>
-      </svg>
-      <strong>OI</strong>
-    </div>
-    <a class="footer__top mono" href="#top">BACK TO TOP <span>↑</span></a>
-    <div class="footer__bottom mono">
-      <span>OSAMA IBRAHIM</span>
-      <span>SOFTWARE ENGINEER / FULL-STACK DEVELOPER</span>
-      <span>© <span id="copyright-year">2026</span></span>
-    </div>
-  </footer>
-
-  <div class="section-progress" aria-hidden="true"><span id="section-current">00</span><i><b id="section-progress-bar"></b></i><span>06</span></div>
-
-  <div class="page-transition" id="page-transition" aria-hidden="true">
-    <span class="page-transition__line"></span>
-    <strong id="transition-title"></strong>
-  </div>
-  <div class="cursor" id="cursor" aria-hidden="true"><span></span></div>
-  <noscript><div class="noscript-notice">JavaScript is required for the cinematic motion, but the portfolio content remains available below.</div></noscript>
-  <script type="module" src="./app.js"></script>
+  <script src="./app.js"></script>
 </body>
 </html>
