@@ -2,10 +2,6 @@
 
 A dependency-free, systems-driven portfolio designed for direct deployment to GitHub Pages.
 
-## Deploy to GitHub Pages
-
-Copy the project contents to the repository root, push to `main` or `master`, then enable GitHub Pages with **GitHub Actions** as the source. The included workflow deploys the static site automatically.
-
 ## Edit projects
 
 All case-study content lives in `data/projects.js`:
