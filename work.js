@@ -23,7 +23,7 @@ const twitterTitle = qs('#case-twitter-title');
 const twitterDescription = qs('#case-twitter-description');
 if (ogTitle) ogTitle.content = `${project.title} — Osama Ibrahim`;
 if (ogDescription) ogDescription.content = project.overview;
-const caseUrl = `https://osamaibrhim.github.io/OsamaIbrahim/work.html?project=${encodeURIComponent(slug)}`;
+const caseUrl = `https://osamaibrhim.github.io/P/work.html?project=${encodeURIComponent(slug)}`;
 if (canonical) canonical.href = caseUrl;
 if (ogUrl) ogUrl.content = caseUrl;
 if (twitterTitle) twitterTitle.content = `${project.title} — Osama Ibrahim`;

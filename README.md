@@ -1,30 +1,51 @@
-# Osama Ibrahim — V6 Intro & Hero Prototype
+# Osama Ibrahim — Cinematic Portfolio
 
-This prototype replaces the old node/orbit identity with a new cinematic direction.
+A dependency-free, systems-driven portfolio designed for direct deployment to GitHub Pages.
 
-## Run locally
+## Edit projects
 
-Use any static server. For example:
+All case-study content lives in `data/projects.js`:
 
-```bash
-python -m http.server 8080
-```
+- project metadata
+- overview and challenge
+- system nodes
+- capabilities and stack
+- three interface-sequence chapters
+- engineering decisions
+- next-project routing
 
-Then open `http://localhost:8080`.
+The home-page project compositions live in `index.html`.
 
-## Deploy on GitHub Pages
+## Version 4 release candidate
 
-Upload the contents of this directory to a test branch or repository and enable GitHub Pages from the branch root.
+- Animated OI node-logo intro on every load and refresh
+- Interactive full-screen index with selected-project navigation
+- Canvas network background and systems-driven hero
+- No cards, glassmorphism, skill bars, or colorful technology icons
+- Four full-screen project chapters
+- Completed engineering profile, experience, about, contact, and footer chapters
+- Dynamic case-study pages with:
+  - product facts
+  - system map
+  - sticky interface sequence
+  - capabilities
+  - engineering decisions
+  - technology stack
+  - animated next-project transition
+- Desktop and mobile layouts
+- Custom cursor on precise-pointer devices
+- Reduced-motion support
+- Downloadable CV
+- GitHub Pages workflow
 
-## Scope
+No build command, external font dependency, CMS, environment variable, or paid service is required.
 
-This package intentionally contains only the approved gateway of the site:
+## Release-candidate hardening
 
-- new OI aperture mark
-- full intro sequence
-- light-charge pulse
-- camera-entry transition
-- hero composition
-- selected-work opening
-
-The rest of the portfolio should be merged only after this visual direction is accepted in a real browser.
+- Keyboard-accessible fullscreen menu with focus containment
+- Skip links, visible focus states, reduced-data handling, and no-script messaging
+- Canvas frame caps and background animation pausing away from the hero
+- Safe page-transition reset when navigating back/forward
+- Dynamic case-study metadata and canonical URLs
+- Open Graph cover, web manifest, app icons, sitemap, robots.txt, and GitHub Pages 404 fallback
+- Repeatable static QA through `npm run check`
