@@ -16,6 +16,12 @@
   --blood: #c54a54;
   --margin: clamp(16px, 2.2vw, 34px);
   --ease: cubic-bezier(.2,.7,.1,1);
+  /* per-project reveal easing — each echoes that system's own behavior
+     rather than sharing one generic curve across all four case studies */
+  --ease-settle: cubic-bezier(.22,.61,.16,1);   /* BOLD: local data reconciling into place */
+  --ease-turn: cubic-bezier(.3,.66,.18,1);      /* NOOK: product rotating to face the viewer */
+  --ease-converge: cubic-bezier(.16,.84,.28,1); /* TRUST: verification resolving into view */
+  --ease-detect: cubic-bezier(.34,1.56,.64,1);  /* LIFELINE: a match registering, slight overshoot */
 }
 
 * { box-sizing: border-box; }
@@ -576,6 +582,29 @@ body.intro-done .hero__scroll { animation-delay: .45s; }
 .radar { box-shadow: 0 0 100px rgba(197,74,84,.08), inset 0 0 100px rgba(197,74,84,.04); }
 .radar::after { animation: radarPulse 4s ease-out infinite; }
 @keyframes radarPulse { 0% { opacity: 1; transform: scale(.65); } 100% { opacity: 0; transform: scale(1.8); } }
+
+/* project reveal — each visual enters the way its own system behaves,
+   instead of the four case studies sharing one generic slide-up/fade */
+
+/* BOLD: offline-first retail — the visual arrives "unsynced" (soft, drifted,
+   slightly desaturated) and resolves into focus, echoing the local-queue → sync copy */
+.visual--bold { filter: blur(7px) saturate(.7); transform: translateY(60px) translateX(-18px); transition: opacity 1.3s var(--ease-settle), transform 1.3s var(--ease-settle), filter 1.1s var(--ease-settle); }
+.project.is-visible .visual--bold { filter: blur(0) saturate(1); transform: none; }
+
+/* NOOK: the visual is already staged in 3D (preserve-3d); the wrapper turns in
+   from a sharper angle so the storefront rotates to face the viewer on arrival */
+.visual--nook { transform: translateY(60px) rotateY(-24deg) scale(.9); transition: opacity 1.3s var(--ease-turn), transform 1.3s var(--ease-turn); }
+.project.is-visible .visual--nook { transform: none; }
+
+/* TRUST: a verification network resolving into view — clip-path opens from
+   the network's own center point rather than a directional slide */
+.visual--trust { transform: translateY(60px) scale(.94); clip-path: circle(28% at 50% 46%); transition: opacity 1.4s var(--ease-converge), transform 1.4s var(--ease-converge), clip-path 1.4s var(--ease-converge); }
+.project.is-visible .visual--trust { transform: none; clip-path: circle(78% at 50% 46%); }
+
+/* LIFELINE: a match registering on the radar — scales in past its resting
+   size and settles, the one deliberate overshoot among the four */
+.visual--lifeline { transform: translateY(60px) scale(.8); transition: opacity 1.1s var(--ease-detect), transform 1.1s var(--ease-detect); }
+.project.is-visible .visual--lifeline { transform: none; }
 
 .page-transition {
   position: fixed;
