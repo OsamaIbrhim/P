@@ -20,7 +20,7 @@ npm run check
 The expected public URL is:
 
 ```text
-https://osamaibrhim.github.io/OsamaIbrahim/
+https://osamaibrhim.github.io/P/
 ```
 
 No build command, environment variables, external fonts, CMS, or paid services are required.
